@@ -236,7 +236,7 @@ padding:4rem 3.5rem;
         fetchpriority="high"
       >
     {%- elsif template.name == 'product' and product.featured_image -%}
-      <link rel="preload" as="image" href="{{ product.featured_image | image_url: width: 650 }}" fetchpriority="high">
+      <link rel="preload" as="image" href="{{ product.featured_image | image_url: width: 1000 }}" fetchpriority="high">
     {%- endif -%}
     {% render 'ss-yett' %}
 
